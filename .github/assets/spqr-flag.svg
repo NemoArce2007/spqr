@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 400" width="600" height="400" fill="#ffda70">
+  <title>SPQR · 金色月桂环与绛红旗面</title>
+  <rect width="600" height="400" fill="#980e1c"/>
+  <defs>
+    <path id="leaves" d="M0 0Q-31 1-49-33Q-15-31 0 0M-3 2Q-27 28-57 24Q-37 0-3 2"/>
+    <g id="branch">
+      <path d="M323 344C214 342 150 279 150 199S211 63 262 56C202 73 155 131 155 199C155 279 225 338 324 337Z"/>
+      <use xlink:href="#leaves" transform="rotate(10 300 200) translate(300 345) scale(0.82)"/>
+      <use xlink:href="#leaves" transform="rotate(25 300 200) translate(300 345) scale(0.92)"/>
+      <use xlink:href="#leaves" transform="rotate(40 300 200) translate(300 345) scale(0.96)"/>
+      <use xlink:href="#leaves" transform="rotate(55 300 200) translate(300 345) scale(0.98)"/>
+      <use xlink:href="#leaves" transform="rotate(70 300 200) translate(300 345) scale(1)"/>
+      <use xlink:href="#leaves" transform="rotate(85 300 200) translate(300 345) scale(1)"/>
+      <use xlink:href="#leaves" transform="rotate(100 300 200) translate(300 345) scale(0.98)"/>
+      <use xlink:href="#leaves" transform="rotate(115 300 200) translate(300 345) scale(0.94)"/>
+      <use xlink:href="#leaves" transform="rotate(130 300 200) translate(300 345) scale(0.88)"/>
+      <use xlink:href="#leaves" transform="rotate(145 300 200) translate(300 345) scale(0.76)"/>
+      <path d="M235 69Q250 43 292 43Q272 66 235 69M300 338Q271 348 262 360L272 359L274 369Q282 352 305 342Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#branch"/>
+  <use xlink:href="#branch" transform="translate(600 0) scale(-1 1)"/>
+  <path d="M300 331l10 10-10 10-10-10Z"/>
+  <g fill-rule="evenodd" transform="translate(43 13) scale(.855 .925)">
+    <path d="M221 172v16h-2c-2-9-8-13-16-13-7 0-11 4-11 9 0 12 32 14 32 33 0 12-10 20-24 20-7 0-14-2-20-5v-17h2c2 11 9 16 18 16 8 0 12-4 12-10 0-13-31-14-31-33 0-11 9-19 22-19 6 0 12 2 18 3Z"/>
+    <path d="M229 170h29c16 0 24 8 24 19 0 13-11 22-29 19v-4c10 0 15-5 15-15 0-9-5-14-14-14h-4v52c0 5 2 6 9 6v2h-30v-2c6 0 8-2 8-6v-49c0-4-2-6-8-6Z"/>
+    <path d="M319 169c20 0 34 13 34 33 0 16-8 27-21 32 10 9 19 13 28 12v2c-15 6-30 1-44-11-18-1-31-14-31-34 0-20 14-34 34-34Zm-1 5c-13 0-19 12-19 27 0 18 8 31 21 31s19-12 19-27c0-18-8-31-21-31Z"/>
+    <path d="M357 170h30c16 0 24 7 24 18 0 9-6 16-15 19l15 20q5 6 11 6v2h-11c-9 0-13-3-18-10l-12-18h-3v20c0 4 2 6 8 6v2h-29v-2c6 0 8-2 8-6v-49c0-4-2-6-8-6Zm21 5v27h6c9 0 13-6 13-14 0-9-5-13-13-13Z"/>
+  </g>
+</svg>

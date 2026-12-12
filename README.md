@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/mark.svg" alt="SPQR 神庙徽标" width="88" />
+  <img src=".github/assets/spqr-flag.svg" alt="红底金色月桂环 SPQR 旗帜" width="156" />
 </p>
 <h1 align="center">SPQR · 罗马史 3D 交互地图</h1>
 <p align="center"><a href="https://spqr.yu3jia.top/">打开罗马地图</a></p>
