@@ -92,6 +92,10 @@ npm run dev
 
 欧洲地形部分使用欧盟资助的 Copernicus EU-DEM、USGS、NOAA 等资料。Natural Earth 数据为公有领域。Cinzel、Noto Serif SC 子集及软件许可见 `public/` 下的许可文件，也可从网页“史料与说明”查看。
 
+## 自动部署
+
+GitHub 仓库通过 Vercel 的 Git 集成发布。推送到 `main` 会自动触发生产部署，其他分支和 PR 可生成预览。Vercel 按 [vercel.json](vercel.json) 执行 `npm ci`，再运行 `npm run check && npm run build`。数据与模型检查、类型检查和打包通过后，发布 `dist/`。来自外部贡献者的预览可能需要维护者批准。
+
 ## 开发与校验
 
 使用 Node.js 22.19 与 npm。常规运行无需重新处理数据。

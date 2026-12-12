@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import {stripTypeScriptTypes} from 'node:module'
 import assert from 'node:assert/strict'
 const read=name=>fs.readFileSync('src/'+name,'utf8')
-const transcode=code=>stripTypeScriptTypes(code,{mode:'transform'}).replace("from 'three'","from "+JSON.stringify(import.meta.resolve('three')))
+const transcode=code=>stripTypeScriptTypes(code).replace("from 'three'","from "+JSON.stringify(import.meta.resolve('three')))
 const source=read('data.ts').replace("import catalogue from './places.json'","const catalogue = "+read('places.json'))
 async function load(code){return import('data:text/javascript;base64,'+Buffer.from(transcode(code)).toString('base64'))}
 const {sites,cities,places,others,asSite}=await load(source)
